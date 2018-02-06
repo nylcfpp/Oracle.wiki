@@ -1,4 +1,5 @@
-`begin
+```sql
+begin
   sys.dbms_scheduler.create_job(job_name            => 'AG_PN_RPT.JOB_PR_REFRESH',
                                 job_type            => 'PLSQL_BLOCK',
                                 job_action          => 'begin
@@ -13,4 +14,4 @@
                                 comments            => '');
 end;
 /
-`
+```
